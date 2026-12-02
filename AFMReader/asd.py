@@ -791,8 +791,7 @@ def read_channel_data(
         frame_data = frame_data.reshape((y_pixels, x_pixels))
         frames.append(frame_data)
 
-    frames = np.array(frames)
-    return frames
+    return np.array(frames)
 
 
 def create_analogue_digital_converter(
