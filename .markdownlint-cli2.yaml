@@ -12,6 +12,8 @@ config:
 # Globs
 globs:
   - "**/*.md"
+ignores:
+  - ".venv/**/*.md"
 
 # Fix any fixable errors
 fix: true
